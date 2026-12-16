@@ -1,5 +1,5 @@
-# CoastFormer
-Repository of the submitted paper "CoastFormer: AI-Driven Mapping of Anthropogenic Coastal Regions", data are available upon request via mailing the corresponding author.
+# BeachFormer
+Repository of the submitted paper "BeachFormer: AI-Driven Mapping of Recreational Beach Use", data are available upon request via mailing the corresponding author.
 
 The files are the following :
 preprocessing:
